@@ -1,4 +1,4 @@
-# busyspark
+# Butterfly
 
 Mail and calendar in one app, for macOS and Fedora.
 
@@ -20,7 +20,9 @@ Get the `.dmg` or `.rpm` from the [latest release](https://github.com/busyspark-
 
 **macOS** (Apple silicon, macOS 12 or later): Apple hasn't notarized the app, so macOS blocks the first start. Allow it in System Settings under Privacy & Security.
 
-**Fedora** (x86_64): `sudo dnf install ./busyspark-*.rpm`
+**Fedora** (x86_64): `sudo dnf install ./butterfly-*.rpm`
+
+Up to 0.5.0 the app was called busyspark. That is still the name of its file and of this repo.
 
 Later versions show up in the app itself, under "Neuigkeiten" in the settings.
 
